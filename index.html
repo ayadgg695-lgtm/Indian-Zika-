@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Indian Zika Restaurant — delicious Indian favourites at affordable prices.">
+  <title>Indian Zika Restaurant | Great Taste, Great Value</title>
+  <style>
+    :root{--ink:#252016;--cream:#fff9ed;--orange:#e66a24;--gold:#f3b83f;--green:#315b3b;--muted:#756c5d}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream)}
+    a{color:inherit;text-decoration:none}.topbar{background:var(--green);color:#fff;text-align:center;padding:9px 16px;font:600 13px Arial,sans-serif;letter-spacing:.08em}
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px max(6vw,22px);background:#fffdf7;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #2c241010}
+    .brand{font-size:25px;font-weight:bold;color:var(--green)}.brand span{color:var(--orange)}nav{display:flex;gap:25px;font:600 14px Arial,sans-serif}nav a:hover{color:var(--orange)}
+    .hero{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:65px max(7vw,24px);background:radial-gradient(circle at 85% 20%,#f8d58c 0,transparent 27%),linear-gradient(120deg,#fff5df,#f8e7c8)}
+    .eyebrow{font:700 12px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--green)}h1{font-size:clamp(48px,6vw,78px);line-height:.98;margin:18px 0;color:#302416}h1 em{color:var(--orange);font-style:normal}.hero p{font:17px/1.7 Arial,sans-serif;color:#5d5344;max-width:490px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:15px 23px;border-radius:4px;background:var(--orange);color:white;font:700 14px Arial,sans-serif}.btn.secondary{background:transparent;border:1px solid var(--green);color:var(--green)}
+    .food-art{min-height:390px;border-radius:48% 48% 12px 12px;background:linear-gradient(145deg,#c65b24,#7d2f19);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;box-shadow:0 25px 50px #6b351c30}.food-art:before{content:'✦';position:absolute;color:#f8cf75;font-size:280px;opacity:.17}.plate{width:min(72%,360px);aspect-ratio:1;border-radius:50%;background:#f9f0db;border:13px solid #e8d6b4;box-shadow:0 12px 28px #3b180c55;display:flex;align-items:center;justify-content:center;text-align:center;font-size:clamp(62px,8vw,100px);z-index:1}.plate small{display:block;font:700 13px Arial,sans-serif;color:var(--green);letter-spacing:.12em;margin-top:5px}
+    section{padding:78px max(7vw,24px)}.section-head{text-align:center;margin:0 auto 38px;max-width:650px}.section-head h2{font-size:clamp(34px,4vw,48px);margin:10px 0}.section-head p{font:15px/1.7 Arial,sans-serif;color:var(--muted)}
+    .menu{background:#fffdf7}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1120px;margin:auto}.dish{background:var(--cream);border:1px solid #eadfca;border-radius:9px;overflow:hidden}.dish .emoji{height:155px;display:grid;place-items:center;background:linear-gradient(135deg,#f6d99c,#f3b66c);font-size:76px}.dish .info{padding:19px}.dish h3{font-size:22px;margin:0 0 8px}.dish p{font:14px/1.55 Arial,sans-serif;color:var(--muted);min-height:44px;margin:0 0 12px}.price{font:700 12px Arial,sans-serif;color:var(--green);letter-spacing:.08em;text-transform:uppercase}
+    .story{background:#315b3b;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.story h2{font-size:clamp(36px,4vw,52px);margin:12px 0}.story p{font:16px/1.8 Arial,sans-serif;color:#e5ecdf}.story .eyebrow{color:#f5c66b}.promise{border:1px solid #ffffff55;border-radius:10px;padding:30px}.promise strong{display:block;color:#f5c66b;font-size:28px;margin-bottom:8px}
+    .visit{text-align:center}.visit p{font:16px/1.7 Arial,sans-serif;color:var(--muted)}footer{background:#211d16;color:#e8dfcf;padding:25px max(7vw,24px);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font:13px Arial,sans-serif}
+    @media(max-width:800px){header{flex-wrap:wrap}nav{gap:15px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding-top:55px}.food-art{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.story{grid-template-columns:1fr}}
+    @media(max-width:480px){.brand{font-size:21px}nav{font-size:12px;gap:12px}.cards{grid-template-columns:1fr}.dish .emoji{height:135px}section{padding-top:58px;padding-bottom:58px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">FRESH FLAVOURS • WARM HOSPITALITY • AFFORDABLE PRICES</div>
+  <header>
+    <a class="brand" href="#home">INDIAN <span>ZIKA</span></a>
+    <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit us</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">A little taste of India</div>
+        <h1>Big flavour.<br><em>Small prices.</em></h1>
+        <p>Welcome to Indian Zika Restaurant, where comforting Indian favourites, freshly made snacks and a good cup of chai come together at prices that feel just right.</p>
+        <div class="actions"><a class="btn" href="#menu">Explore our favourites</a><a class="btn secondary" href="#visit">Find us</a></div>
+      </div>
+      <div class="food-art" aria-label="Decorative Indian food illustration"><div class="plate">🍛<small>MADE WITH FLAVOUR</small></div></div>
+    </section>
+    <section class="menu" id="menu">
+      <div class="section-head"><div class="eyebrow">Good food, good mood</div><h2>Our famous favourites</h2><p>From rich and creamy curries to crispy snacks and warming chai, there is something to enjoy.</p></div>
+      <div class="cards">
+        <article class="dish"><div class="emoji">🍛</div><div class="info"><h3>Butter Chicken</h3><p>Creamy, comforting chicken curry with a rich tomato flavour.</p><div class="price">Affordable favourite</div></div></article>
+        <article class="dish"><div class="emoji">🥟</div><div class="info"><h3>Indian Samosas</h3><p>Crispy golden pastries with a delicious savoury filling.</p><div class="price">A perfect snack</div></div></article>
+        <article class="dish"><div class="emoji">☕</div><div class="info"><h3>Chai</h3><p>A warm, fragrant cup of tea, perfect any time of day.</p><div class="price">Freshly brewed</div></div></article>
+        <article class="dish"><div class="emoji">🍚</div><div class="info"><h3>Afghani Pulao</h3><p>Fragrant rice inspired by a much-loved Afghan classic.</p><div class="price">Customer favourite</div></div></article>
+      </div>
+    </section>
+    <section class="story" id="about">
+      <div><div class="eyebrow">Welcome to our table</div><h2>Delicious food should be for everyone.</h2><p>At Indian Zika Restaurant, we believe a great meal does not need a big price tag. Come by for your favourites, share a snack with friends, and enjoy a little taste of home.</p></div>
+      <div class="promise"><strong>Great taste. Fair prices.</strong><p>We focus on the dishes people love and a friendly experience that keeps you coming back.</p></div>
+    </section>
+    <section class="visit" id="visit"><div class="eyebrow">We would love to see you</div><h2>Come hungry. Leave happy.</h2><p>Visit Indian Zika Restaurant for your favourite Indian dishes.</p><p><strong>Address:</strong> Add your restaurant address here<br><strong>Phone / WhatsApp:</strong> Add your contact number here<br><strong>Opening hours:</strong> Add your opening hours here</p><a class="btn" href="https://www.google.com/maps" target="_blank" rel="noopener">Open Google Maps</a></section>
+  </main>
+  <footer><span>© <span id="year"></span> Indian Zika Restaurant</span><span>Made with flavour and care.</span></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
